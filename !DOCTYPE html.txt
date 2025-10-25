@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dbarni — Har barni mein ghar ka pyaar</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Configure Tailwind to use Inter font and define custom colors -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        // Sophisticated color palette
+                        'dbarni-primary': '#701010', // Darker, richer Maroon
+                        'dbarni-accent': '#C9A000', // Muted, deep Gold
+                        'dbarni-bg': '#F5F5DC', // Beige/Cream for warmth
+                        'dbarni-dark': '#303030', // Near-black for elegant text
+                    },
+                    fontFamily: {
+                        // Using a standard, clean sans-serif font
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Custom styles for professional look */
+        .hero-title {
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+        }
+        .product-card {
+            transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+        }
+        .product-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 15px rgba(0, 0, 0, 0.1);
+        }
+    </style>
+</head>
+<body class="bg-dbarni-bg font-sans text-dbarni-dark antialiased">
+
+    <!-- Header & Navigation (Fixed at top, clean) -->
+    <header class="sticky top-0 z-20 bg-white shadow-md">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logo/Brand Name -->
+                <a href="#" class="text-3xl font-extrabold tracking-widest text-dbarni-primary">DBARNI</a>
+                <!-- Navigation -->
+                <nav class="hidden md:flex space-x-10 text-lg font-medium">
+                    <a href="#story" class="text-dbarni-dark hover:text-dbarni-accent transition duration-200">Our Story</a>
+                    <a href="#products" class="text-dbarni-dark hover:text-dbarni-accent transition duration-200">Pickle Range</a>
+                    <a href="#custom" class="text-dbarni-dark hover:text-dbarni-accent transition duration-200">Custom Order</a>
+                    <a href="#contact" class="text-dbarni-dark hover:text-dbarni-accent transition duration-200">Contact</a>
+                </nav>
+                <!-- Mobile Menu Button (Placeholder) -->
+                <div class="md:hidden">
+                    <button class="text-dbarni-dark p-2 rounded-md hover:bg-dbarni-primary/10 transition">
+                        <!-- SVG Hamburger Icon -->
+                        <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section (Clean, centered with premium image background) -->
+    <section class="relative bg-dbarni-primary/95 text-white overflow-hidden flex items-center justify-center min-h-[80vh]">
+        <!-- Background image - Darkened for high contrast text -->
+        <div class="absolute inset-0 z-0">
+            <img src="https://i.imgur.com/G5g2mJc.jpeg" alt="Dbarni Premium Pickle Jar on a red background" class="w-full h-full object-cover opacity-70">
+            <div class="absolute inset-0 bg-dbarni-primary/60"></div>
+        </div>
+
+        <div class="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center py-20">
+            <h1 class="text-6xl md:text-8xl font-black tracking-tighter mb-6 text-dbarni-accent hero-title">
+                Dbarni
+            </h1>
+            <h2 class="text-2xl md:text-4xl font-light mb-10 max-w-4xl mx-auto">
+                Har bottle mein ghar ka pyaar.
+            </h2>
+            <a href="#products" class="inline-block px-12 py-4 text-xl font-bold bg-dbarni-accent text-dbarni-primary rounded-full shadow-2xl hover:bg-yellow-500 transform hover:scale-105 transition duration-300 ease-in-out border-4 border-white">
+                Shop Authentic Pickles
+            </a>
+        </div>
+    </section>
+
+    <!-- Our Story Section (Image and Text Split) -->
+    <section id="story" class="py-20 md:py-32 bg-white">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="md:grid md:grid-cols-12 md:gap-12 items-center">
+                
+                <!-- Story Content -->
+                <div class="md:col-span-6 order-2 md:order-1">
+                    <h2 class="text-4xl font-extrabold mb-4 text-dbarni-primary border-l-4 border-dbarni-accent pl-4">
+                        The Legacy of Daulat
+                    </h2>
+                    <p class="text-xl leading-relaxed mb-6 font-semibold">
+                        Dbarni is Daulat's Dream, Preserved in a Barni.
+                    </p>
+                    <p class="text-lg leading-relaxed mb-4 text-gray-600">
+                        The **'D' stands for Daulat**, the woman behind this dream, and **'Barni'** — the traditional earthen pot that preserves the essence of Indian flavors. After devoting 50 years to her family, Daulat poured her patience, warmth, and purity into Dbarni.
+                    </p>
+                    <p class="text-lg leading-relaxed mb-4 text-gray-600">
+                        Every jar is 100% homemade, carrying the authentic taste of **Bihar** and celebrating the courage of a new beginning. We use only carefully selected, pure ingredients.
+                    </p>
+                </div>
+
+                <!-- Image/Info Card -->
+                <div class="md:col-span-6 order-1 md:order-2 mb-10 md:mb-0 flex justify-center">
+                    <img src="https://i.imgur.com/8QG3y4e.png" alt="Dbarni Ingredients and Quality Information Card" class="rounded-xl shadow-2xl w-full max-w-lg object-cover">
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Products Section (Grid layout with two lifestyle images integrated) -->
+    <section id="products" class="py-20 md:py-32 bg-dbarni-bg">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-4xl md:text-5xl font-extrabold mb-4 text-dbarni-dark">
+                Our Signature Range 
+            </h2>
+            <p class="text-xl text-dbarni-dark/70 mb-16 max-w-3xl mx-auto">
+                Every pickle is a story of flavor, love, and culture — handcrafted at home using traditional recipes.
+            </p>
+
+            <!-- Product Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
+
+                <!-- Product Card 1: Aam ka Achaar -->
+                <div class="bg-white p-8 rounded-2xl shadow-lg product-card border-t-4 border-dbarni-accent text-left">
+                    <div class="text-5xl mb-4">🥭</div>
+                    <h3 class="text-2xl font-bold mb-2 text-dbarni-primary">Aam ka Achaar</h3>
+                    <p class="text-gray-600">The soul of every Indian kitchen. Hand-picked raw mangoes blended with mustard oil and traditional spices for the perfect balance of tangy and spicy.</p>
+                </div>
+
+                <!-- Product Card 2: Mirch ka Achaar -->
+                <div class="bg-white p-8 rounded-2xl shadow-lg product-card border-t-4 border-red-600 text-left">
+                    <div class="text-5xl mb-4">🌶️</div>
+                    <h3 class="text-2xl font-bold mb-2 text-dbarni-primary">Mirch ka Achaar</h3>
+                    <p class="text-gray-600">For those who crave heat! Fresh green chillies mixed with aromatic spices, delivering the fiery twist your meal has been waiting for.</p>
+                </div>
+
+                <!-- Product Card 3: Mix Veg Achaar -->
+                <div class="bg-white p-8 rounded-2xl shadow-lg product-card border-t-4 border-green-700 text-left">
+                    <div class="text-5xl mb-4">🥕</div>
+                    <h3 class="text-2xl font-bold mb-2 text-dbarni-primary">Mix Veg Achaar</h3>
+                    <p class="text-gray-600">A vibrant medley of hand-cut seasonal vegetables soaked in tangy masala — a celebration of traditional homemade textures.</p>
+                </div>
+
+                <!-- Lifestyle Image 1 -->
+                <div class="lg:col-span-1 bg-white rounded-2xl shadow-lg overflow-hidden flex justify-center items-center p-4 product-card">
+                    <img src="https://i.imgur.com/B9P6s8N.jpeg" alt="Dbarni pickle jar with traditional decor" class="rounded-xl w-full h-full object-cover shadow-inner">
+                </div>
+                
+                <!-- Product Card 4: Dry Fruit Achaar -->
+                <div class="bg-white p-8 rounded-2xl shadow-lg product-card border-t-4 border-amber-800 text-left">
+                    <div class="text-5xl mb-4">🌰</div>
+                    <h3 class="text-2xl font-bold mb-2 text-dbarni-primary">Dry Fruit Achaar</h3>
+                    <p class="text-gray-600">A royal twist on tradition — crunchy dry fruits blended with rich spices, creating a one-of-a-kind pickle that's both luxurious and delicious.</p>
+                </div>
+                
+                <!-- Lifestyle Image 2 -->
+                <div class="lg:col-span-1 bg-white rounded-2xl shadow-lg overflow-hidden flex justify-center items-center p-4 product-card">
+                    <img src="https://i.imgur.com/kP4wB0m.jpeg" alt="Dbarni pickle jar with traditional kettle" class="rounded-xl w-full h-full object-cover shadow-inner">
+                </div>
+
+                <!-- Product Card 5: Sarson Sauce -->
+                <div class="bg-white p-8 rounded-2xl shadow-lg product-card border-t-4 border-yellow-600 text-left">
+                    <div class="text-5xl mb-4">🌾</div>
+                    <h3 class="text-2xl font-bold mb-2 text-dbarni-primary">Sarson Sauce</h3>
+                    <p class="text-gray-600">Smooth, spicy, and packed with bold mustard flavour — perfect as a versatile dip, spread, or side. Pure Bihar-style magic!</p>
+                </div>
+
+                <!-- Product Card 6: Meetha Achaar -->
+                <div class="bg-white p-8 rounded-2xl shadow-lg product-card border-t-4 border-orange-600 text-left">
+                    <div class="text-5xl mb-4">🍯</div>
+                    <h3 class="text-2xl font-bold mb-2 text-dbarni-primary">Meetha Achaar</h3>
+                    <p class="text-gray-600">A touch of comforting sweetness. Jaggery and select spices give a nostalgic taste that reminds you of your grandmother's kitchen.</p>
+                </div>
+                
+                <!-- Empty spacer to maintain layout symmetry -->
+                <div class="hidden lg:block"></div> 
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Custom-Made Pickles Section (Highly professional call to action) -->
+    <section id="custom" class="py-20 md:py-32 bg-dbarni-primary text-white">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-4xl md:text-5xl font-extrabold mb-4 text-dbarni-accent">
+                Bespoke Orders
+            </h2>
+            <p class="text-xl font-light mb-12 opacity-90 max-w-3xl mx-auto">
+                Taste is personal. We offer customisation on every batch to ensure your pickle is made just the way you like it, with the purity you expect.
+            </p>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Custom Option 1 -->
+                <div class="p-6 bg-white/10 rounded-xl border-b-4 border-dbarni-accent/70">
+                    <p class="text-5xl mb-3 text-dbarni-accent">🚫</p>
+                    <p class="font-bold text-xl">Allergy & Dietary Needs</p>
+                    <small class="opacity-75">No garlic, no onion, or specific oil requests.</small>
+                </div>
+                <!-- Custom Option 2 -->
+                <div class="p-6 bg-white/10 rounded-xl border-b-4 border-dbarni-accent/70">
+                    <p class="text-5xl mb-3 text-dbarni-accent">🧂</p>
+                    <p class="font-bold text-xl">Purity & Tradition</p>
+                    <small class="opacity-75">Preparation with Sendha Namak (rock salt) for festivals.</small>
+                </div>
+                <!-- Custom Option 3 -->
+                <div class="p-6 bg-white/10 rounded-xl border-b-4 border-dbarni-accent/70">
+                    <p class="text-5xl mb-3 text-dbarni-accent">🔥</p>
+                    <p class="font-bold text-xl">Spice Precision</p>
+                    <small class="opacity-75">Choose your precise level of heat, from mild to fiery.</small>
+                </div>
+            </div>
+
+            <a href="#contact" class="mt-16 inline-block px-10 py-4 text-xl font-bold bg-dbarni-accent text-dbarni-primary rounded-full shadow-2xl hover:bg-yellow-500 transform hover:scale-105 transition duration-300 ease-in-out">
+                Submit a Custom Order Enquiry
+            </a>
+        </div>
+    </section>
+
+    <!-- Contact & Footer -->
+    <footer id="contact" class="bg-dbarni-dark py-16 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h3 class="text-3xl font-extrabold mb-6 text-dbarni-accent">Contact Us</h3>
+            <p class="mb-8 text-lg opacity-80">
+                For wholesale, customisation, or any queries, Daulat's kitchen is here to help.
+            </p>
+
+            <!-- Contact Info Block -->
+            <div class="space-y-4 mb-10 max-w-sm mx-auto">
+                <p class="text-xl flex items-center justify-center space-x-3">
+                    <span class="text-dbarni-accent">📧</span>
+                    <a href="mailto:hello@dbarni.com" class="hover:text-dbarni-accent transition">hello@dbarni.com</a>
+                </p>
+                <p class="text-xl flex items-center justify-center space-x-3">
+                    <span class="text-dbarni-accent">📞</span>
+                    <span>+91 98765 43210</span>
+                </p>
+            </div>
+
+            <div class="mt-12 pt-8 border-t border-white/20">
+                <p class="text-sm opacity-60">
+                    &copy; 2025 Dbarni Foods. All Rights Reserved.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
